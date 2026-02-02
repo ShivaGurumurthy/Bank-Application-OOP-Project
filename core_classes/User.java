@@ -2,19 +2,19 @@ package core_classes;
 
 public class User {
 	
-	private int userId;
+	private String userId;
 	private String name;
 	private String phoneNumber;
 	private String email;
 	
-	public User(int userId, String name, String phoneNumber, String email) {
+	public User(String userId, String name, String phoneNumber, String email) {
 		this.userId = userId;
 		this.name = name;
 		this.phoneNumber = phoneNumber;
 		this.email = email;
 	}
 
-	public int getUserId() {
+	public String getUserId() {
 		return userId;
 	}
 	
@@ -30,7 +30,7 @@ public class User {
 		return email;
 	}
 
-	public void setUserId(int userId) {
+	public void setUserId(String userId) {
 		this.userId = userId;
 	}
 
